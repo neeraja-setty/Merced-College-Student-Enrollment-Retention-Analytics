@@ -1,0 +1,6 @@
+student_id,program,semester,credits,gpa,retained
+1001,Nursing,Fall 2026,12,3.5,Yes
+1002,Business,Fall 2026,9,2.4,No
+1003,Biology,Fall 2026,15,3.8,Yes
+1004,Computer Science,Fall 2026,6,1.9,No
+1005,Psychology,Fall 2026,12,3.2,Yes
